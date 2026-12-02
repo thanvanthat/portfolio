@@ -61,8 +61,126 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "gilli",
+    slug: "the-last-frequency",
     number: "02",
+    title: "The Last Frequency",
+    statement: "A broadcast in your own voice. Something in the station is listening.",
+    description:
+      "A first-person psychological thriller in Unreal Engine 5.8, written in pure C++ with no Blueprints. A radio transmission in your own voice leads you into an abandoned coastal radio station in a storm, where something hunts by sound and by light.",
+    categories: ["game"],
+    type: "First-person psychological thriller",
+    role: "Game design · Gameplay programming (C++) · Level & atmosphere",
+    engine: "Unreal Engine 5.8 · C++",
+    technologies: [
+      "Unreal Engine 5.8",
+      "C++ (no Blueprints)",
+      "Enhanced Input",
+      "Procedural Mesh Component",
+      "Three.js (web prototype)",
+      "Web Audio (web prototype)",
+      "Vitest",
+      "Playwright",
+    ],
+    status: "In development",
+    visual: "lastfrequency",
+    device: "desktop",
+    atmosphere: { accent: "#e7b06a", base: "#070b0c", glow: "#1f4a45" },
+    overview:
+      "You receive a broadcast in your own voice, recorded on a night you can't remember. It leads you to Grayhaven Relay, an abandoned radio station on the coast, in a storm. You explore its rooms, piece together contradictory recordings and solve environmental puzzles while something in the building listens for you. The game is being built in Unreal Engine 5.8 entirely in C++; the full Chapter 1 design was first proven as a playable web prototype.",
+    problem:
+      "Horror often leans on jump scares and scripted chases. The goal here was tension that comes from systems: a threat that reacts to what you do, so every footstep, door and flashlight is a decision.",
+    concept:
+      "Make sound the core mechanic. The Listener hears footsteps, doors and clutter and sees by your flashlight, so the player has to crouch, keep the light off and choose when to move. Memory shifts change the station while you are not looking, so the place itself becomes unreliable.",
+    responsibilities: [
+      "Game design: story, the station's nine areas, three puzzles and four endings",
+      "Unreal Engine 5.8 project in pure C++: no Blueprints, Enhanced Input for controls",
+      "Runtime geometry with the Procedural Mesh Component",
+      "The Listener: a six-state threat (dormant, patrol, investigate, search, hunt, retreat) driven by sound and sight",
+      "Sound-driven stealth: footsteps by gait and floor surface, doors, clutter and breaker overloads",
+      "Playable web prototype of Chapter 1 in Three.js with synthesized audio, 58 unit tests and a browser smoke test",
+    ],
+    system: [
+      { label: "Noise", detail: "Footsteps, doors, clutter and machines emit sound events with a position and a radius." },
+      { label: "Hearing", detail: "The Listener hears them; walls halve how far a sound carries." },
+      { label: "Sight", detail: "It sees by your flashlight and stance; crouching in the dark keeps you hidden." },
+      { label: "Hunt", detail: "It investigates, searches and hunts along a navigation graph, opening doors in its way." },
+      { label: "Safe rooms", detail: "Some rooms it never enters, so the player always has somewhere to think." },
+    ],
+    process: [
+      {
+        heading: "Prove the design on the web",
+        body: "Built Chapter 1 as a browser vertical slice in Three.js: the station, the Listener, three puzzles, memory shifts and four endings, covered by unit tests and a scripted browser playthrough. It is playable on itch.io.",
+      },
+      {
+        heading: "Rebuild in Unreal Engine",
+        body: "Moving the game to Unreal Engine 5.8 as a pure C++ project, with Enhanced Input for controls and the Procedural Mesh Component for runtime geometry.",
+      },
+      {
+        heading: "Atmosphere",
+        body: "Storm, rain and lightning outside; flickering light, a flooded utility room and a radio that tunes to the past inside. Light and sound carry the story as much as the recordings do.",
+      },
+    ],
+    result:
+      "The Unreal Engine 5.8 version is in development. Chapter 1 is playable now in the browser on itch.io, with a 60-second gameplay trailer.",
+    highlights: [
+      { value: "UE 5.8", label: "Unreal Engine" },
+      { value: "100% C++", label: "No Blueprints" },
+      { value: "6", label: "Threat AI states" },
+      { value: "4", label: "Endings" },
+    ],
+    note: "Screens and the trailer are from the playable web prototype (Three.js). Unreal Engine captures will replace them as the Unreal build progresses.",
+    screens: [
+      {
+        src: "/projects/last-frequency/1-porch.webp",
+        alt: "The porch of Grayhaven Relay at night in the rain, with the subtitle of a recorded voice",
+        caption: "Arrival: the transmission in your own voice",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/last-frequency/2-reception.webp",
+        alt: "The station's reception with a flashlight on a framed photograph",
+        caption: "Reception: the photograph that changes when you look away",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/last-frequency/3-radio.webp",
+        alt: "The studio radio console puzzle locked at 94.30 MHz",
+        caption: "The studio console: tuning to 94.3",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/last-frequency/4-listener.webp",
+        alt: "A tall, thin figure with antenna wires walking down a dark corridor toward the player",
+        caption: "The Listener, coming down the service corridor",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/last-frequency/5-missing-night.webp",
+        alt: "The flooded utility room's pumps lit by a flashlight during a memory shift",
+        caption: "The flooded utility room returns to the missing night",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/last-frequency/6-transmitter.webp",
+        alt: "The amber-lit transmitter room with reel decks and racks",
+        caption: "The transmitter room and the final recording",
+        width: 1600,
+        height: 900,
+      },
+    ],
+    links: [
+      { label: "Play the web prototype", href: "https://thanvanthat.itch.io/the-last-frequency", kind: "live" },
+      { label: "Watch the trailer", href: "https://youtu.be/CI8xMjKTMHo", kind: "live" },
+    ],
+  },
+  {
+    slug: "gilli",
+    number: "03",
     title: "Gilli",
     statement: "Tamil Nadu's street game, rebuilt in 3D with real physics.",
     description:
@@ -194,7 +312,7 @@ export const projects: Project[] = [
   },
   {
     slug: "snakes-and-ladders-3d",
-    number: "03",
+    number: "04",
     title: "Snakes & Ladders 3D",
     statement: "A board game where the snakes actually bite.",
     description:
@@ -320,7 +438,7 @@ export const projects: Project[] = [
   },
   {
     slug: "freshco-ai",
-    number: "04",
+    number: "05",
     title: "FreshCO AI",
     statement: "Scan food. Use it before it becomes waste.",
     description:
@@ -447,7 +565,7 @@ export const projects: Project[] = [
   },
   {
     slug: "grantpilot-ai",
-    number: "05",
+    number: "06",
     title: "GrantPilot AI",
     statement: "From government tender to review-ready bid.",
     description:
@@ -578,7 +696,7 @@ export const projects: Project[] = [
   },
   {
     slug: "echo-protocol-escape",
-    number: "06",
+    number: "07",
     title: "Echo Protocol: Escape",
     statement: "Third-person action-adventure prototype.",
     description:
@@ -624,7 +742,7 @@ export const projects: Project[] = [
   },
   {
     slug: "eco-dash",
-    number: "07",
+    number: "08",
     title: "Eco Dash",
     statement: "A sustainability-focused endless runner.",
     description:
@@ -668,7 +786,7 @@ export const projects: Project[] = [
   },
   {
     slug: "game-dev-event-platform",
-    number: "08",
+    number: "09",
     title: "Game Dev Event Platform",
     statement: "A home base for game development events.",
     description:
@@ -721,6 +839,7 @@ export const getNextProject = (slug: string) => {
 
 /** Order of the Game Development pinned sequence. */
 export const gameProjects = [
+  "the-last-frequency",
   "gilli",
   "snakes-and-ladders-3d",
   "brainverse-ai",

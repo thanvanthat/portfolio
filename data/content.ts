@@ -21,8 +21,8 @@ export const timeline: TimelineEntry[] = [
   {
     chapter: "II",
     title: "Worlds",
-    body: "Moved into game development: Unreal Engine 5, Blueprints, levels, materials and MetaHumans, then shipped Gilli, a 3D physics game with a C# engine.",
-    tags: ["Unreal Engine 5", "Blueprints", "C#", "Gilli"],
+    body: "Moved into game development: Unreal Engine 5, Blueprints, levels, materials and MetaHumans. Shipped Gilli, a 3D physics game with a C# engine, and started The Last Frequency, a psychological thriller in Unreal Engine 5.8 written in C++.",
+    tags: ["Unreal Engine 5", "C++", "Gilli", "The Last Frequency"],
   },
   {
     chapter: "III",

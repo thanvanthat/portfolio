@@ -427,4 +427,5 @@ const scenes: Record<ProjectVisualKey, (props: SceneProps) => ReactElement> = {
   echo: EchoScene,
   ecodash: EcoDashScene,
   eventplatform: EventPlatformScene,
+  lastfrequency: EchoScene,
 };
