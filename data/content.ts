@@ -21,8 +21,8 @@ export const timeline: TimelineEntry[] = [
   {
     chapter: "II",
     title: "Worlds",
-    body: "Moved into game development: Unreal Engine 5, Blueprints, levels, materials and MetaHumans. Shipped Gilli, a 3D physics game with a C# engine, and started The Last Frequency, a psychological thriller in Unreal Engine 5.8 written in C++.",
-    tags: ["Unreal Engine 5", "C++", "Gilli", "The Last Frequency"],
+    body: "Moved into game development: Unreal Engine 5, Blueprints, levels, materials and MetaHumans. Shipped Gilli, a 3D physics game with a C# engine, and built two Unreal Engine 5.8 games in C++: Dead Ledger, a noir detective game in a ten-district city, and The Last Frequency, a psychological thriller.",
+    tags: ["Unreal Engine 5", "C++", "Dead Ledger", "The Last Frequency", "Gilli"],
   },
   {
     chapter: "III",

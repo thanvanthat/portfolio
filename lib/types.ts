@@ -4,7 +4,7 @@ export type ProjectStatus = "Live" | "In development" | "Prototype" | "Concept p
 
 /** Identifies which procedural artwork renders for a project. */
 export type ProjectVisualKey =
-  "brainverse" | "gilli" | "snakes" | "freshco" | "grantpilot" | "echo" | "ecodash" | "eventplatform" | "lastfrequency";
+  "brainverse" | "gilli" | "snakes" | "freshco" | "grantpilot" | "echo" | "ecodash" | "eventplatform" | "lastfrequency" | "deadledger";
 
 export interface ProjectAtmosphere {
   /** Accent color used sparingly for highlights, states and hover. */
