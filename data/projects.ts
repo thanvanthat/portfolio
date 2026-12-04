@@ -61,8 +61,125 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "the-last-frequency",
+    slug: "dead-ledger",
     number: "02",
+    title: "Dead Ledger",
+    statement: "Seven debts. One arrest. Somebody is keeping the book.",
+    description:
+      "A third-person noir detective game in Unreal Engine 5.8 and C++. Five people are dead in five weeks in the port city of Saltreach, each with a coded card beside them. Search scenes, question suspects, break the ciphers and make your one arrest.",
+    categories: ["game"],
+    type: "Third-person noir detective game",
+    role: "Game design · Story · Gameplay programming (C++) · Procedural city & tools (Python)",
+    engine: "Unreal Engine 5.8 · C++",
+    technologies: [
+      "Unreal Engine 5.8",
+      "C++",
+      "Enhanced Input",
+      "Unreal Python (editor scripting)",
+      "NumPy / SciPy",
+      "MetaHuman face rig",
+      "Unreal automation tests",
+      "Kokoro-82M (offline voices)",
+    ],
+    status: "In development",
+    visual: "deadledger",
+    device: "desktop",
+    atmosphere: { accent: "#d9534f", base: "#09080a", glow: "#3d1626" },
+    overview:
+      "Saltreach, 2:13 AM. Five people are dead in five weeks, and beside each lies a white card in cipher, ruled twice in red the way a bookkeeper closes an account. The papers call the writer the Auditor, and he says there are seven debts. You play Detective Rowan Locke across seven chapters and a ten-district city, on foot, by cab or in your own 1930s sedan. You get one arrest.",
+    problem:
+      "Most crime games solve their mysteries for you: follow the marker, press the button, watch the reveal. The aim was a detective game you solve by paying attention, where shooting costs you and the official story is wrong.",
+    concept:
+      "Three pillars: listening over shooting, every shot has a cost, and the official story is wrong. An arrest needs three net pieces of evidence on one suspect, and you only get one. Clues are held up against each other in the satchel, ciphers are worked on a wheel, and tapes of a late-night radio caller are recorded at receivers before they go off air. The killer plays fair: the clues to him are there from the first scene.",
+    responsibilities: [
+      "Game design and story: seven chapters, an invented cast, ciphers, deductions and four endings, with all violence off screen",
+      "Gameplay in C++ with no Anim Blueprints: the detective, evidence and arrest rules, heat and a Wanted state, the satchel, cipher wheel, tapes and saving",
+      "Saltreach, a 0.52 km² city in ten districts, laid out and dressed by Python tools: 104 blocks, 13,362 placed pieces, 770 street lamps and a room behind every street door",
+      "Traffic that steers like a real car (rear axle on the turning circle, slowed to what the tyres can hold), a drivable 1930s sedan and cabs between 11 stands",
+      "Police who guard corners and walk beats, then chase and search when you are Wanted",
+      "Faces and clothes built in code: nine sculpted heads that blink, look, talk and show a mood from the MetaHuman face rig, and coats with a cloth shading model",
+      "Menus, map with routes, minimap, settings and customization, all drawn in a C++ HUD",
+      "An original score composed in code, three synced music stems that rise with danger, and 147 voiced lines made offline",
+    ],
+    system: [
+      { label: "Search", detail: "Crime scenes, suspects and every street door hold clues, papers and supplies." },
+      { label: "Deduce", detail: "Hold one clue against another in the satchel and work the ciphers on the wheel." },
+      { label: "Listen", detail: "Record the Night Caller's broadcast at a radio box within 45 seconds; every real tape says the same thing." },
+      { label: "Heat", detail: "Every shot raises heat. At 50 you are Wanted and the crooked cops hunt you." },
+      { label: "Arrest", detail: "Three net pieces of evidence on one suspect. One arrest, and a wrong one ends the case." },
+    ],
+    process: [
+      {
+        heading: "A city built by tools",
+        body: "Rather than place ten districts by hand, Python scripts plan the streets and blocks, draw the map, generate the building pieces and dress every street. The game draws thousands of pieces as a few instanced meshes and moves twelve real lights to the lamps nearest the player.",
+      },
+      {
+        heading: "Nothing that breaks the spell",
+        body: "Going through the trailer frame by frame showed a car cutting a corner through a lamppost. Traffic and the player's car were rewritten on a real steering model, and automated tests now check that every part of a car stays on the road through every kind of turn.",
+      },
+      {
+        heading: "Sound and voice",
+        body: "The score is composed in code in D minor and layers explore, tension and chase stems by danger. Every line is voiced offline with an open model, mastered to one loudness, and the story test fails if a line has no recording.",
+      },
+    ],
+    result:
+      "All seven chapters are playable start to finish, with four endings and a 52-second announcement trailer. The case rules, traffic, car and story are covered by automated tests. Next: real MetaHumans, period clothes, rain and kit-built facades.",
+    highlights: [
+      { value: "UE 5.8", label: "Unreal Engine · C++" },
+      { value: "7", label: "Chapters" },
+      { value: "10", label: "City districts" },
+      { value: "147", label: "Voiced lines" },
+    ],
+    note: "Screens are from the game's announcement trailer, captured in Unreal Engine 5.8. Car model \"1930s vintage car\" by NimZeWarhog (Fab), CC BY. Animations by Quaternius, CC0.",
+    screens: [
+      {
+        src: "/projects/dead-ledger/1-main-street.webp",
+        alt: "Main Street at night: 1930s sedans on a wet road beside the pink neon of the Velvet Room",
+        caption: "Main Street and the Velvet Room",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/dead-ledger/2-pier-9.webp",
+        alt: "Top-down view of the Pier 9 warehouse floor under work lamps, a body under a white sheet and a detective nearby",
+        caption: "Pier 9: the fifth entry",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/dead-ledger/3-locke.webp",
+        alt: "The detective in a hat and coat walking down a dark, rain-wet street toward the neon",
+        caption: "Rowan Locke on Main Street",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/dead-ledger/4-map.webp",
+        alt: "The pause-menu map of Saltreach with districts, roads, icons, a legend and the harbour",
+        caption: "The map of Saltreach, with the route to the next lead",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/dead-ledger/5-old-town.webp",
+        alt: "A cream 1930s car outside Crane House in Old Town at night",
+        caption: "Old Town: a cab outside Crane House",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/projects/dead-ledger/6-lighthouse.webp",
+        alt: "A red and white lighthouse and keeper's house on an island at night, the city skyline behind",
+        caption: "Lighthouse Point, where the last entry is written",
+        width: 1600,
+        height: 900,
+      },
+    ],
+    links: [{ label: "Source on GitHub", href: "https://github.com/thanvanthat/Dead-Ledger", kind: "source" }],
+  },
+  {
+    slug: "the-last-frequency",
+    number: "03",
     title: "The Last Frequency",
     statement: "A broadcast in your own voice. Something in the station is listening.",
     description:
@@ -180,7 +297,7 @@ export const projects: Project[] = [
   },
   {
     slug: "gilli",
-    number: "03",
+    number: "04",
     title: "Gilli",
     statement: "Tamil Nadu's street game, rebuilt in 3D with real physics.",
     description:
@@ -312,7 +429,7 @@ export const projects: Project[] = [
   },
   {
     slug: "snakes-and-ladders-3d",
-    number: "04",
+    number: "05",
     title: "Snakes & Ladders 3D",
     statement: "A board game where the snakes actually bite.",
     description:
@@ -438,7 +555,7 @@ export const projects: Project[] = [
   },
   {
     slug: "freshco-ai",
-    number: "05",
+    number: "06",
     title: "FreshCO AI",
     statement: "Scan food. Use it before it becomes waste.",
     description:
@@ -565,7 +682,7 @@ export const projects: Project[] = [
   },
   {
     slug: "grantpilot-ai",
-    number: "06",
+    number: "07",
     title: "GrantPilot AI",
     statement: "From government tender to review-ready bid.",
     description:
@@ -696,7 +813,7 @@ export const projects: Project[] = [
   },
   {
     slug: "echo-protocol-escape",
-    number: "07",
+    number: "08",
     title: "Echo Protocol: Escape",
     statement: "Third-person action-adventure prototype.",
     description:
@@ -742,7 +859,7 @@ export const projects: Project[] = [
   },
   {
     slug: "eco-dash",
-    number: "08",
+    number: "09",
     title: "Eco Dash",
     statement: "A sustainability-focused endless runner.",
     description:
@@ -786,7 +903,7 @@ export const projects: Project[] = [
   },
   {
     slug: "game-dev-event-platform",
-    number: "09",
+    number: "10",
     title: "Game Dev Event Platform",
     statement: "A home base for game development events.",
     description:
@@ -839,6 +956,7 @@ export const getNextProject = (slug: string) => {
 
 /** Order of the Game Development pinned sequence. */
 export const gameProjects = [
+  "dead-ledger",
   "the-last-frequency",
   "gilli",
   "snakes-and-ladders-3d",

@@ -428,4 +428,5 @@ const scenes: Record<ProjectVisualKey, (props: SceneProps) => ReactElement> = {
   ecodash: EcoDashScene,
   eventplatform: EventPlatformScene,
   lastfrequency: EchoScene,
+  deadledger: EchoScene,
 };
